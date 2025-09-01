@@ -1,0 +1,9 @@
+# Docker
+
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Docker volumes
+
+.docker/
